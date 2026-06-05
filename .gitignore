@@ -1,0 +1,35 @@
+# Sensitive
+.credentials.json
+mcp.json
+
+# Ephemeral runtime state
+backups/
+cache/
+daemon/
+downloads/
+file-history/
+ide/
+paste-cache/
+session-env/
+sessions/
+shell-snapshots/
+tasks/
+telemetry/
+history.jsonl
+mcp-needs-auth-cache.json
+.last-cleanup
+.last-update-result.json
+.caveman-active
+
+# Plugins — nested git repos; reinstall from installed_plugins.json on new device
+plugins/marketplaces/
+plugins/install-counts-cache.json
+plugins/known_marketplaces.json
+
+# Projects — session logs ephemeral; keep only memory/ subdirs
+projects/**/*.jsonl
+projects/**/*.meta.json
+projects/**/tool-results/
+projects/**/subagents/
+!projects/**/memory/
+!projects/**/memory/**

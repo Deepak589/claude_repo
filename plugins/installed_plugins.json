@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "plugins": {
+    "caveman@caveman": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Deepak\\.claude\\plugins\\cache\\caveman\\caveman\\c2ed24b3e5d4",
+        "version": "c2ed24b3e5d4",
+        "installedAt": "2026-04-18T08:14:04.724Z",
+        "lastUpdated": "2026-04-18T08:14:04.724Z",
+        "gitCommitSha": "c2ed24b3e5d412cd0c25197b2bc9af587621fd99"
+      }
+    ],
+    "frontend-design@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Deepak\\.claude\\plugins\\cache\\claude-plugins-official\\frontend-design\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-04-30T22:44:54.770Z",
+        "lastUpdated": "2026-06-05T13:49:35.789Z",
+        "gitCommitSha": "0d640cbee6d63a60e4c1e3afa6e8df6c545dd769"
+      }
+    ],
+    "vercel-plugin@vercel": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Deepak\\.claude\\plugins\\cache\\vercel\\vercel-plugin\\b4803caa71cf",
+        "version": "0.40.1",
+        "installedAt": "2026-05-01T20:00:48.665Z",
+        "lastUpdated": "2026-05-01T20:00:48.665Z",
+        "gitCommitSha": "b4803caa71cf3277f1178f35f7189f9b8d20f6bb"
+      }
+    ],
+    "superpowers@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Deepak\\.claude\\plugins\\cache\\claude-plugins-official\\superpowers\\5.1.0",
+        "version": "5.1.0",
+        "installedAt": "2026-05-09T11:21:26.227Z",
+        "lastUpdated": "2026-05-09T11:21:26.227Z",
+        "gitCommitSha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7"
+      }
+    ]
+  }
+}
